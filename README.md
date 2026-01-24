@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hi, I’m Anthony
 
-<!--
-**Anthony8894/Anthony8894** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an aspiring IT professional with a strong interest in **systems administration, cloud infrastructure, and cybersecurity... anything TECH related!**. I enjoy learning by building. From Linux servers and Docker environments to cloud-based virtual machines and security labs.
 
-Here are some ideas to get you started:
+Currently, I’m focused on:
+- 🖥️ Building and documenting hands-on labs (Linux, Windows Server, Azure)
+- ☁️ Learning cloud fundamentals with **Microsoft Azure**
+- 🔐 Strengthening my knowledge in **networking, security, and system administration**
+- 📚 Preparing for industry certifications and real-world IT roles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I believe in **learning in public**, so this GitHub is where I document my projects, experiments, and lessons learned along the way. My goal is to grow into a well-rounded sysadmin / infrastructure engineer who understands both on-prem and cloud environments.
+
+Feel free to message me or add me on my socials!
