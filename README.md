@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Anthony Le
+# 👋 Hi, I'm Anthony
 
 I'm an IT professional working in a Managed Service Provider (MSP) environment and a current undergraduate student pursuing a **Bachelor's degree in Information Technology at Western Governors University (WGU)**.
 
