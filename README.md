@@ -1,13 +1,42 @@
-# 👋 Hi, I’m Anthony
+# 👋 Hi, I'm Anthony Le
 
-I’m an aspiring IT professional with a strong interest in **systems administration, cloud infrastructure, and cybersecurity... anything TECH related!**. I enjoy learning by building. From Linux servers and Docker environments to cloud-based virtual machines and security labs.
+I'm an IT professional working in a Managed Service Provider (MSP) environment and a current undergraduate student pursuing a **Bachelor's degree in Information Technology at Western Governors University (WGU)**.
 
-Currently, I’m focused on:
-- 🖥️ Building and documenting hands-on labs (Linux, Windows Server, Azure)
-- ☁️ Learning cloud fundamentals with **Microsoft Azure**
-- 🔐 Strengthening my knowledge in **networking, security, and system administration**
-- 📚 Preparing for industry certifications and real-world IT roles
+My professional experience includes Microsoft 365 administration, identity and access management, endpoint security, and technical support across business environments.
 
-I believe in **learning in public**, so this GitHub is where I document my projects, experiments, and lessons learned along the way. My goal is to grow into a well-rounded sysadmin / infrastructure engineer who understands both on-prem and cloud environments.
+I'm passionate about building and securing IT infrastructure, automating administrative tasks, and expanding my knowledge through hands-on projects.
 
-Feel free to message me or add me on my socials!
+## 🎯 Technical Focus
+
+- 🔐 **Identity & Access Management** — Microsoft Entra ID, Active Directory, MFA and Conditional Access.
+- ☁️ **Microsoft Cloud** — Microsoft 365, Azure, Exchange Online and Intune.
+- 🌐 **Networking** — TCP/IP, DNS, DHCP, VLANs, routing and network security.
+- 🖥️ **IT Infrastructure** — Windows Server, Linux, Docker, Proxmox and virtualization.
+- 🛡️ **Cybersecurity** — Endpoint security, identity protection, threat investigation and security monitoring.
+- ⚙️ **Automation** — PowerShell and administrative scripting.
+
+## 🛠️ Featured Projects
+
+### [Microsoft 365 Dental Lab](https://github.com/Anthony8894/M365-Dental-Lab)
+
+An enterprise-inspired Microsoft 365 environment focused on identity management, endpoint administration, security policies and real-world IT scenarios.
+
+### Homelab Infrastructure
+
+A multi-node, self-hosted infrastructure environment utilizing Raspberry Pi, Proxmox, Linux and Docker to explore virtualization, networking, service deployment, monitoring and infrastructure security.
+
+## 🎓 Education & Continuous Learning
+
+- **Western Governors University** — Bachelor's degree in Information Technology (In Progress)
+- Microsoft cloud and identity administration
+- CCNA preparation
+- PowerShell automation
+- Cybersecurity and enterprise infrastructure
+
+## 🚀 Career Direction
+
+I'm working toward a career in **Microsoft cloud administration, identity and access management, and infrastructure engineering**, supported by strong networking, security and automation fundamentals.
+
+This GitHub serves as a portfolio of my hands-on projects, technical documentation and continuous professional development.
+
+Feel free to reach out to me on my socials!
